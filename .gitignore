@@ -37,8 +37,7 @@ frontend/db.sqlite3
 # katalog docelowy collectstatic
 frontend/staticfiles/
 
-# (Uwaga) zachowujemy źródła statyczne:
-# frontend/static/  << NIE ignorować (to Twoje pliki źródłowe)
+# frontend/static/
 
 # --- IDE / OS ---
 .vscode/
@@ -46,6 +45,6 @@ frontend/staticfiles/
 .DS_Store
 Thumbs.db
 
-# --- Raporty/eksport (jeśli generujesz do katalogu tymczasowego) ---
+# --- Raporty/eksport ---
 # reports/tmp/
 # app/tmp/
